@@ -1,5 +1,113 @@
 # Changelog
 
+## Lucide 1.84.0
+
+Updated from [1.74.0 to 1.84.0](https://github.com/lucide-icons/lucide/compare/1.74.0...1.84.0), 2151 icons in total.
+
+### Added (62)
+
+<details>
+<summary>Show icons</summary>
+
+- `app-window-mac-minus` (`IconAppWindowMacMinus`)
+- `app-window-mac-plus` (`IconAppWindowMacPlus`)
+- `app-window-minus` (`IconAppWindowMinus`)
+- `app-window-plus` (`IconAppWindowPlus`)
+- `balcony` (`IconBalcony`)
+- `baseball` (`IconBaseball`)
+- `basketball` (`IconBasketball`)
+- `beach-ball` (`IconBeachBall`)
+- `bowl-chopsticks` (`IconBowlChopsticks`)
+- `bowling` (`IconBowling`)
+- `box-dashed` (`IconBoxDashed`)
+- `boxing-glove` (`IconBoxingGlove`)
+- `braces-sigma` (`IconBracesSigma`)
+- `chevrons-down-up-offset` (`IconChevronsDownUpOffset`)
+- `chevrons-right-left-offset` (`IconChevronsRightLeftOffset`)
+- `chocolate-bar` (`IconChocolateBar`)
+- `circle-speed-lines` (`IconCircleSpeedLines`)
+- `columns-2-plus-left` (`IconColumns2PlusLeft`)
+- `columns-2-plus-right` (`IconColumns2PlusRight`)
+- `diagram-sankey` (`IconDiagramSankey`)
+- `elevator` (`IconElevator`)
+- `file-text-sparkles` (`IconFileTextSparkles`)
+- `folder-network` (`IconFolderNetwork`)
+- `folder-plus-corner` (`IconFolderPlusCorner`)
+- `football` (`IconFootball`)
+- `football-helmet` (`IconFootballHelmet`)
+- `globe-clock` (`IconGlobeClock`)
+- `golf-ball` (`IconGolfBall`)
+- `graph-path` (`IconGraphPath`)
+- `hole` (`IconHole`)
+- `ice-skate` (`IconIceSkate`)
+- `image-sparkles` (`IconImageSparkles`)
+- `jacket` (`IconJacket`)
+- `list-x-corner` (`IconListXCorner`)
+- `mail-send` (`IconMailSend`)
+- `package-arrow-bend-up-left` (`IconPackageArrowBendUpLeft`)
+- `paint-gun` (`IconPaintGun`)
+- `plane-off` (`IconPlaneOff`)
+- `rectangle-horizontal-play` (`IconRectangleHorizontalPlay`)
+- `rectangle-horizontal-plus` (`IconRectangleHorizontalPlus`)
+- `rows-2-plus-bottom` (`IconRows2PlusBottom`)
+- `rows-2-plus-top` (`IconRows2PlusTop`)
+- `screwdriver` (`IconScrewdriver`)
+- `shuttlecock` (`IconShuttlecock`)
+- `square-plus-corner` (`IconSquarePlusCorner`)
+- `square-text-align-bottom-center` (`IconSquareTextAlignBottomCenter`)
+- `square-text-align-bottom-left` (`IconSquareTextAlignBottomLeft`)
+- `square-text-align-bottom-right` (`IconSquareTextAlignBottomRight`)
+- `square-text-align-middle-center` (`IconSquareTextAlignMiddleCenter`)
+- `square-text-align-middle-left` (`IconSquareTextAlignMiddleLeft`)
+- `square-text-align-middle-right` (`IconSquareTextAlignMiddleRight`)
+- `square-text-align-top-center` (`IconSquareTextAlignTopCenter`)
+- `square-text-align-top-left` (`IconSquareTextAlignTopLeft`)
+- `square-text-align-top-right` (`IconSquareTextAlignTopRight`)
+- `stairs-arrow-down-left` (`IconStairsArrowDownLeft`)
+- `stairs-arrow-up-right` (`IconStairsArrowUpRight`)
+- `steering-wheel` (`IconSteeringWheel`)
+- `table-tennis` (`IconTableTennis`)
+- `tennis-ball` (`IconTennisBall`)
+- `train-high-speed` (`IconTrainHighSpeed`)
+- `trash-leaf` (`IconTrashLeaf`)
+- `user-round-clock` (`IconUserRoundClock`)
+
+</details>
+
+### Changed shape (26)
+
+<details>
+<summary>Show icons</summary>
+
+- `calendar-arrow-up` (`IconCalendarArrowUp`)
+- `calendar-clock` (`IconCalendarClock`)
+- `clipboard-clock` (`IconClipboardClock`)
+- `cloud-download` (`IconCloudDownload`)
+- `cloud-upload` (`IconCloudUpload`)
+- `file-clock` (`IconFileClock`)
+- `file-output` (`IconFileOutput`)
+- `folder-clock` (`IconFolderClock`)
+- `list-clock` (`IconListClock`)
+- `mail-clock` (`IconMailClock`)
+- `monitor-smartphone` (`IconMonitorSmartphone`)
+- `party-popper` (`IconPartyPopper`)
+- `rectangle-horizontal` (`IconRectangleHorizontal`)
+- `rectangle-vertical` (`IconRectangleVertical`)
+- `smartphone` (`IconSmartphone`)
+- `smartphone-charging` (`IconSmartphoneCharging`)
+- `smartphone-user-round` (`IconSmartphoneUserRound`)
+- `spray-can` (`IconSprayCan`)
+- `square-sigma` (`IconSquareSigma`)
+- `sunrise` (`IconSunrise`)
+- `sunset` (`IconSunset`)
+- `tablet-smartphone` (`IconTabletSmartphone`)
+- `waves-arrow-down` (`IconWavesArrowDown`)
+- `waves-arrow-up` (`IconWavesArrowUp`)
+- `wind-arrow-down` (`IconWindArrowDown`)
+- `wind-arrow-up` (`IconWindArrowUp`)
+
+</details>
+
 ## Lucide 1.74.0
 
 Updated from [0.93.0 to 1.74.0](https://github.com/lucide-icons/lucide/compare/v0.93.0...1.74.0), 2089 icons in total.
