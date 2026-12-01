@@ -3,11 +3,15 @@
 package fyne_lucide
 
 // LucideVersion is the release of Lucide embedded in this package.
-const LucideVersion = "1.74.0"
+const LucideVersion = "1.85.0"
 
-// Deprecated aliases of 140 renamed icons. Like upstream, each alias is kept
+// Deprecated aliases of 147 renamed icons. Like upstream, each alias is kept
 // until the next major release of Lucide.
 var (
+	// IconAccessibility is the former name of IconPersonWheelchairMobility.
+	//
+	// Deprecated: Lucide 1.85.0 renamed "accessibility" to "person-wheelchair-mobility", use IconPersonWheelchairMobility. The alias is removed with Lucide 2.
+	IconAccessibility = IconPersonWheelchairMobility
 	// IconAlarmCheck is the former name of IconAlarmClockCheck.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "alarm-check" to "alarm-clock-check", use IconAlarmClockCheck. The alias is removed with Lucide 2.
@@ -100,6 +104,10 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "bar-chart-horizontal" to "chart-bar", use IconChartBar. The alias is removed with Lucide 2.
 	IconBarChartHorizontal = IconChartBar
+	// IconBike is the former name of IconPersonCycling.
+	//
+	// Deprecated: Lucide 1.85.0 renamed "bike" to "person-cycling", use IconPersonCycling. The alias is removed with Lucide 2.
+	IconBike = IconPersonCycling
 	// IconBold is the former name of IconLetterB.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "bold" to "letter-b", use IconLetterB. The alias is removed with Lucide 2.
@@ -380,6 +388,14 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "line-chart" to "chart-line", use IconChartLine. The alias is removed with Lucide 2.
 	IconLineChart = IconChartLine
+	// IconLink2 is the former name of IconLinkHorizontal.
+	//
+	// Deprecated: Lucide 1.85.0 renamed "link-2" to "link-horizontal", use IconLinkHorizontal. The alias is removed with Lucide 2.
+	IconLink2 = IconLinkHorizontal
+	// IconLink2Off is the former name of IconLinkHorizontalOff.
+	//
+	// Deprecated: Lucide 1.85.0 renamed "link-2-off" to "link-horizontal-off", use IconLinkHorizontalOff. The alias is removed with Lucide 2.
+	IconLink2Off = IconLinkHorizontalOff
 	// IconLoader2 is the former name of IconLoaderCircle.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "loader-2" to "loader-circle", use IconLoaderCircle. The alias is removed with Lucide 2.
@@ -452,6 +468,10 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "pause-octagon" to "octagon-pause", use IconOctagonPause. The alias is removed with Lucide 2.
 	IconPauseOctagon = IconOctagonPause
+	// IconPersonStanding is the former name of IconPersonArmsSpread.
+	//
+	// Deprecated: Lucide 1.85.0 renamed "person-standing" to "person-arms-spread", use IconPersonArmsSpread. The alias is removed with Lucide 2.
+	IconPersonStanding = IconPersonArmsSpread
 	// IconPieChart is the former name of IconChartPie.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "pie-chart" to "chart-pie", use IconChartPie. The alias is removed with Lucide 2.
@@ -532,6 +552,14 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "tv-2" to "tv-minimal", use IconTvMinimal. The alias is removed with Lucide 2.
 	IconTv2 = IconTvMinimal
+	// IconUnlink is the former name of IconLinkBroken.
+	//
+	// Deprecated: Lucide 1.85.0 renamed "unlink" to "link-broken", use IconLinkBroken. The alias is removed with Lucide 2.
+	IconUnlink = IconLinkBroken
+	// IconUnlink2 is the former name of IconLinkHorizontalBroken.
+	//
+	// Deprecated: Lucide 1.85.0 renamed "unlink-2" to "link-horizontal-broken", use IconLinkHorizontalBroken. The alias is removed with Lucide 2.
+	IconUnlink2 = IconLinkHorizontalBroken
 	// IconUnlock is the former name of IconLockOpen.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "unlock" to "lock-open", use IconLockOpen. The alias is removed with Lucide 2.
@@ -572,6 +600,7 @@ var (
 
 // aliases maps deprecated icon names to their current names.
 var aliases = map[string]string{
+	"accessibility":        "person-wheelchair-mobility",
 	"alarm-check":          "alarm-clock-check",
 	"alarm-minus":          "alarm-clock-minus",
 	"alarm-plus":           "alarm-clock-plus",
@@ -595,6 +624,7 @@ var aliases = map[string]string{
 	"bar-chart-3":          "chart-column",
 	"bar-chart-4":          "chart-column-increasing",
 	"bar-chart-horizontal": "chart-bar",
+	"bike":                 "person-cycling",
 	"bold":                 "letter-b",
 	"box-select":           "square-dashed",
 	"building-2":           "building-complex",
@@ -665,6 +695,8 @@ var aliases = map[string]string{
 	"laugh":                "face-grinning",
 	"layout":               "panels-top-left",
 	"line-chart":           "chart-line",
+	"link-2":               "link-horizontal",
+	"link-2-off":           "link-horizontal-off",
 	"loader-2":             "loader-circle",
 	"mail-question":        "mail-question-mark",
 	"mail-warning":         "mail-exclamation-point",
@@ -683,6 +715,7 @@ var aliases = map[string]string{
 	"palmtree":             "tree-palm",
 	"pause-circle":         "circle-pause",
 	"pause-octagon":        "octagon-pause",
+	"person-standing":      "person-arms-spread",
 	"pie-chart":            "chart-pie",
 	"play-circle":          "circle-play",
 	"plus-circle":          "circle-plus",
@@ -703,6 +736,8 @@ var aliases = map[string]string{
 	"train":                "tram-front",
 	"trash-2":              "trash",
 	"tv-2":                 "tv-minimal",
+	"unlink":               "link-broken",
+	"unlink-2":             "link-horizontal-broken",
 	"unlock":               "lock-open",
 	"upload-cloud":         "cloud-upload",
 	"verified":             "badge-check",
