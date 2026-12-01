@@ -1,5 +1,146 @@
 # Changelog
 
+## Lucide 1.85.0
+
+Updated from [1.74.0 to 1.85.0](https://github.com/lucide-icons/lucide/compare/1.74.0...1.85.0), 2169 icons in total.
+
+### Renamed (7)
+
+The old names stay available as deprecated aliases until Lucide 2; `Lookup` resolves them too. Icons marked ⚠️ look different under the new name.
+
+| Old name | New name | Go | Detected by |
+|---|---|---|---|
+| `accessibility` | `person-wheelchair-mobility` | `IconAccessibility` → `IconPersonWheelchairMobility` | Lucide aliases |
+| `bike` | `person-cycling` | `IconBike` → `IconPersonCycling` | Lucide aliases |
+| `link-2` | `link-horizontal` | `IconLink2` → `IconLinkHorizontal` | Lucide aliases |
+| `link-2-off` | `link-horizontal-off` | `IconLink2Off` → `IconLinkHorizontalOff` | Lucide aliases |
+| `person-standing` | `person-arms-spread` ⚠️ | `IconPersonStanding` → `IconPersonArmsSpread` | Lucide aliases |
+| `unlink` | `link-broken` ⚠️ | `IconUnlink` → `IconLinkBroken` | Lucide aliases |
+| `unlink-2` | `link-horizontal-broken` | `IconUnlink2` → `IconLinkHorizontalBroken` | Lucide aliases |
+
+### Added (80)
+
+<details>
+<summary>Show icons</summary>
+
+- `app-window-mac-minus` (`IconAppWindowMacMinus`)
+- `app-window-mac-plus` (`IconAppWindowMacPlus`)
+- `app-window-mac-x` (`IconAppWindowMacX`)
+- `app-window-minus` (`IconAppWindowMinus`)
+- `app-window-plus` (`IconAppWindowPlus`)
+- `app-window-x` (`IconAppWindowX`)
+- `balcony` (`IconBalcony`)
+- `baseball` (`IconBaseball`)
+- `basketball` (`IconBasketball`)
+- `beach-ball` (`IconBeachBall`)
+- `bowl-chopsticks` (`IconBowlChopsticks`)
+- `bowling` (`IconBowling`)
+- `box-dashed` (`IconBoxDashed`)
+- `boxing-glove` (`IconBoxingGlove`)
+- `braces-sigma` (`IconBracesSigma`)
+- `chevrons-down-up-offset` (`IconChevronsDownUpOffset`)
+- `chevrons-right-left-offset` (`IconChevronsRightLeftOffset`)
+- `chocolate-bar` (`IconChocolateBar`)
+- `circle-list` (`IconCircleList`)
+- `circle-speed-lines` (`IconCircleSpeedLines`)
+- `columns-2-plus-left` (`IconColumns2PlusLeft`)
+- `columns-2-plus-right` (`IconColumns2PlusRight`)
+- `diagram-sankey` (`IconDiagramSankey`)
+- `display-port` (`IconDisplayPort`)
+- `elevator` (`IconElevator`)
+- `file-text-sparkles` (`IconFileTextSparkles`)
+- `folder-network` (`IconFolderNetwork`)
+- `folder-plus-corner` (`IconFolderPlusCorner`)
+- `football` (`IconFootball`)
+- `football-helmet` (`IconFootballHelmet`)
+- `globe-clock` (`IconGlobeClock`)
+- `golf-ball` (`IconGolfBall`)
+- `graph-path` (`IconGraphPath`)
+- `hole` (`IconHole`)
+- `ice-skate` (`IconIceSkate`)
+- `image-sparkles` (`IconImageSparkles`)
+- `jacket` (`IconJacket`)
+- `link-interlocked` (`IconLinkInterlocked`)
+- `link-off` (`IconLinkOff`)
+- `list-x-corner` (`IconListXCorner`)
+- `mail-send` (`IconMailSend`)
+- `package-arrow-bend-up-left` (`IconPackageArrowBendUpLeft`)
+- `paint-gun` (`IconPaintGun`)
+- `person` (`IconPerson`)
+- `person-ellipse` (`IconPersonEllipse`)
+- `person-height` (`IconPersonHeight`)
+- `person-running` (`IconPersonRunning`)
+- `person-sitting` (`IconPersonSitting`)
+- `person-swimming` (`IconPersonSwimming`)
+- `person-walking` (`IconPersonWalking`)
+- `person-walking-cane` (`IconPersonWalkingCane`)
+- `person-walking-stick` (`IconPersonWalkingStick`)
+- `person-wheelchair` (`IconPersonWheelchair`)
+- `persons-holding-hands` (`IconPersonsHoldingHands`)
+- `plane-off` (`IconPlaneOff`)
+- `rectangle-horizontal-play` (`IconRectangleHorizontalPlay`)
+- `rectangle-horizontal-plus` (`IconRectangleHorizontalPlus`)
+- `rows-2-plus-bottom` (`IconRows2PlusBottom`)
+- `rows-2-plus-top` (`IconRows2PlusTop`)
+- `screwdriver` (`IconScrewdriver`)
+- `shuttlecock` (`IconShuttlecock`)
+- `square-list` (`IconSquareList`)
+- `square-plus-corner` (`IconSquarePlusCorner`)
+- `square-text-align-bottom-center` (`IconSquareTextAlignBottomCenter`)
+- `square-text-align-bottom-left` (`IconSquareTextAlignBottomLeft`)
+- `square-text-align-bottom-right` (`IconSquareTextAlignBottomRight`)
+- `square-text-align-middle-center` (`IconSquareTextAlignMiddleCenter`)
+- `square-text-align-middle-left` (`IconSquareTextAlignMiddleLeft`)
+- `square-text-align-middle-right` (`IconSquareTextAlignMiddleRight`)
+- `square-text-align-top-center` (`IconSquareTextAlignTopCenter`)
+- `square-text-align-top-left` (`IconSquareTextAlignTopLeft`)
+- `square-text-align-top-right` (`IconSquareTextAlignTopRight`)
+- `stairs-arrow-down-left` (`IconStairsArrowDownLeft`)
+- `stairs-arrow-up-right` (`IconStairsArrowUpRight`)
+- `steering-wheel` (`IconSteeringWheel`)
+- `table-tennis` (`IconTableTennis`)
+- `tennis-ball` (`IconTennisBall`)
+- `train-high-speed` (`IconTrainHighSpeed`)
+- `trash-leaf` (`IconTrashLeaf`)
+- `user-round-clock` (`IconUserRoundClock`)
+
+</details>
+
+### Changed shape (27)
+
+<details>
+<summary>Show icons</summary>
+
+- `calendar-arrow-up` (`IconCalendarArrowUp`)
+- `calendar-clock` (`IconCalendarClock`)
+- `clipboard-clock` (`IconClipboardClock`)
+- `cloud-download` (`IconCloudDownload`)
+- `cloud-upload` (`IconCloudUpload`)
+- `file-clock` (`IconFileClock`)
+- `file-output` (`IconFileOutput`)
+- `folder-clock` (`IconFolderClock`)
+- `link` (`IconLink`)
+- `list-clock` (`IconListClock`)
+- `mail-clock` (`IconMailClock`)
+- `monitor-smartphone` (`IconMonitorSmartphone`)
+- `party-popper` (`IconPartyPopper`)
+- `rectangle-horizontal` (`IconRectangleHorizontal`)
+- `rectangle-vertical` (`IconRectangleVertical`)
+- `smartphone` (`IconSmartphone`)
+- `smartphone-charging` (`IconSmartphoneCharging`)
+- `smartphone-user-round` (`IconSmartphoneUserRound`)
+- `spray-can` (`IconSprayCan`)
+- `square-sigma` (`IconSquareSigma`)
+- `sunrise` (`IconSunrise`)
+- `sunset` (`IconSunset`)
+- `tablet-smartphone` (`IconTabletSmartphone`)
+- `waves-arrow-down` (`IconWavesArrowDown`)
+- `waves-arrow-up` (`IconWavesArrowUp`)
+- `wind-arrow-down` (`IconWindArrowDown`)
+- `wind-arrow-up` (`IconWindArrowUp`)
+
+</details>
+
 ## Lucide 1.74.0
 
 Updated from [0.93.0 to 1.74.0](https://github.com/lucide-icons/lucide/compare/v0.93.0...1.74.0), 2089 icons in total.
