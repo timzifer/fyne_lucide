@@ -1,10 +1,17 @@
 {
-  "version": "1.74.0",
+  "version": "1.86.0",
   "releases": [
     "0.93.0",
-    "1.74.0"
+    "1.74.0",
+    "1.86.0"
   ],
   "aliases": [
+    {
+      "name": "accessibility",
+      "target": "person-wheelchair-mobility",
+      "since": "1.86.0",
+      "source": "upstream"
+    },
     {
       "name": "alarm-check",
       "target": "alarm-clock-check",
@@ -141,6 +148,12 @@
       "name": "bar-chart-horizontal",
       "target": "chart-bar",
       "since": "1.74.0",
+      "source": "upstream"
+    },
+    {
+      "name": "bike",
+      "target": "person-cycling",
+      "since": "1.86.0",
       "source": "upstream"
     },
     {
@@ -564,6 +577,18 @@
       "source": "upstream"
     },
     {
+      "name": "link-2",
+      "target": "link-horizontal",
+      "since": "1.86.0",
+      "source": "upstream"
+    },
+    {
+      "name": "link-2-off",
+      "target": "link-horizontal-off",
+      "since": "1.86.0",
+      "source": "upstream"
+    },
+    {
       "name": "loader-2",
       "target": "loader-circle",
       "since": "1.74.0",
@@ -669,6 +694,12 @@
       "name": "pause-octagon",
       "target": "octagon-pause",
       "since": "1.74.0",
+      "source": "upstream"
+    },
+    {
+      "name": "person-standing",
+      "target": "person-arms-spread",
+      "since": "1.86.0",
       "source": "upstream"
     },
     {
@@ -789,6 +820,18 @@
       "name": "tv-2",
       "target": "tv-minimal",
       "since": "1.74.0",
+      "source": "upstream"
+    },
+    {
+      "name": "unlink",
+      "target": "link-broken",
+      "since": "1.86.0",
+      "source": "upstream"
+    },
+    {
+      "name": "unlink-2",
+      "target": "link-horizontal-broken",
+      "since": "1.86.0",
       "source": "upstream"
     },
     {
