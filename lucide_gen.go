@@ -3,11 +3,15 @@
 package fyne_lucide
 
 // LucideVersion is the release of Lucide embedded in this package.
-const LucideVersion = "1.74.0"
+const LucideVersion = "1.89.0"
 
-// Deprecated aliases of 140 renamed icons. Like upstream, each alias is kept
+// Deprecated aliases of 151 renamed icons. Like upstream, each alias is kept
 // until the next major release of Lucide.
 var (
+	// IconAccessibility is the former name of IconPersonWheelchairMobility.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "accessibility" to "person-wheelchair-mobility", use IconPersonWheelchairMobility. The alias is removed with Lucide 2.
+	IconAccessibility = IconPersonWheelchairMobility
 	// IconAlarmCheck is the former name of IconAlarmClockCheck.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "alarm-check" to "alarm-clock-check", use IconAlarmClockCheck. The alias is removed with Lucide 2.
@@ -100,6 +104,10 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "bar-chart-horizontal" to "chart-bar", use IconChartBar. The alias is removed with Lucide 2.
 	IconBarChartHorizontal = IconChartBar
+	// IconBike is the former name of IconPersonCycling.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "bike" to "person-cycling", use IconPersonCycling. The alias is removed with Lucide 2.
+	IconBike = IconPersonCycling
 	// IconBold is the former name of IconLetterB.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "bold" to "letter-b", use IconLetterB. The alias is removed with Lucide 2.
@@ -380,6 +388,14 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "line-chart" to "chart-line", use IconChartLine. The alias is removed with Lucide 2.
 	IconLineChart = IconChartLine
+	// IconLink2 is the former name of IconLinkHorizontal.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "link-2" to "link-horizontal", use IconLinkHorizontal. The alias is removed with Lucide 2.
+	IconLink2 = IconLinkHorizontal
+	// IconLink2Off is the former name of IconLinkHorizontalOff.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "link-2-off" to "link-horizontal-off", use IconLinkHorizontalOff. The alias is removed with Lucide 2.
+	IconLink2Off = IconLinkHorizontalOff
 	// IconLoader2 is the former name of IconLoaderCircle.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "loader-2" to "loader-circle", use IconLoaderCircle. The alias is removed with Lucide 2.
@@ -432,6 +448,14 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "music-4" to "sixteenth-notes", use IconSixteenthNotes. The alias is removed with Lucide 2.
 	IconMusic4 = IconSixteenthNotes
+	// IconNavigation2 is the former name of IconNavigationVertical.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "navigation-2" to "navigation-vertical", use IconNavigationVertical. The alias is removed with Lucide 2.
+	IconNavigation2 = IconNavigationVertical
+	// IconNavigation2Off is the former name of IconNavigationVerticalOff.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "navigation-2-off" to "navigation-vertical-off", use IconNavigationVerticalOff. The alias is removed with Lucide 2.
+	IconNavigation2Off = IconNavigationVerticalOff
 	// IconOutdent is the former name of IconListIndentDecrease.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "outdent" to "list-indent-decrease", use IconListIndentDecrease. The alias is removed with Lucide 2.
@@ -452,6 +476,10 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "pause-octagon" to "octagon-pause", use IconOctagonPause. The alias is removed with Lucide 2.
 	IconPauseOctagon = IconOctagonPause
+	// IconPersonStanding is the former name of IconPersonArmsSpread.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "person-standing" to "person-arms-spread", use IconPersonArmsSpread. The alias is removed with Lucide 2.
+	IconPersonStanding = IconPersonArmsSpread
 	// IconPieChart is the former name of IconChartPie.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "pie-chart" to "chart-pie", use IconChartPie. The alias is removed with Lucide 2.
@@ -512,6 +540,14 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "sort-desc" to "arrow-down-wide-narrow", use IconArrowDownWideNarrow. The alias is removed with Lucide 2.
 	IconSortDesc = IconArrowDownWideNarrow
+	// IconSquareSplitHorizontal is the former name of IconSquareAxisVertical.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "square-split-horizontal" to "square-axis-vertical", use IconSquareAxisVertical. The alias is removed with Lucide 2.
+	IconSquareSplitHorizontal = IconSquareAxisVertical
+	// IconSquareSplitVertical is the former name of IconSquareAxisHorizontal.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "square-split-vertical" to "square-axis-horizontal", use IconSquareAxisHorizontal. The alias is removed with Lucide 2.
+	IconSquareSplitVertical = IconSquareAxisHorizontal
 	// IconStopCircle is the former name of IconCircleStop.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "stop-circle" to "circle-stop", use IconCircleStop. The alias is removed with Lucide 2.
@@ -532,6 +568,14 @@ var (
 	//
 	// Deprecated: Lucide 1.74.0 renamed "tv-2" to "tv-minimal", use IconTvMinimal. The alias is removed with Lucide 2.
 	IconTv2 = IconTvMinimal
+	// IconUnlink is the former name of IconLinkBroken.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "unlink" to "link-broken", use IconLinkBroken. The alias is removed with Lucide 2.
+	IconUnlink = IconLinkBroken
+	// IconUnlink2 is the former name of IconLinkHorizontalBroken.
+	//
+	// Deprecated: Lucide 1.89.0 renamed "unlink-2" to "link-horizontal-broken", use IconLinkHorizontalBroken. The alias is removed with Lucide 2.
+	IconUnlink2 = IconLinkHorizontalBroken
 	// IconUnlock is the former name of IconLockOpen.
 	//
 	// Deprecated: Lucide 1.74.0 renamed "unlock" to "lock-open", use IconLockOpen. The alias is removed with Lucide 2.
@@ -572,144 +616,155 @@ var (
 
 // aliases maps deprecated icon names to their current names.
 var aliases = map[string]string{
-	"alarm-check":          "alarm-clock-check",
-	"alarm-minus":          "alarm-clock-minus",
-	"alarm-plus":           "alarm-clock-plus",
-	"album":                "square-bookmark",
-	"alert-circle":         "circle-exclamation-point",
-	"alert-octagon":        "octagon-exclamation-point",
-	"alert-triangle":       "triangle-exclamation-point",
-	"align-center":         "text-align-center",
-	"align-justify":        "text-align-justify",
-	"align-left":           "text-align-start",
-	"align-right":          "text-align-end",
-	"angry":                "face-angry",
-	"annoyed":              "face-expressionless",
-	"archive-restore":      "archive-arrow-up",
-	"arrow-down-circle":    "circle-arrow-down",
-	"arrow-left-circle":    "circle-arrow-left",
-	"arrow-right-circle":   "circle-arrow-right",
-	"arrow-up-circle":      "circle-arrow-up",
-	"bar-chart":            "chart-no-axes-column-increasing",
-	"bar-chart-2":          "chart-no-axes-column",
-	"bar-chart-3":          "chart-column",
-	"bar-chart-4":          "chart-column-increasing",
-	"bar-chart-horizontal": "chart-bar",
-	"bold":                 "letter-b",
-	"box-select":           "square-dashed",
-	"building-2":           "building-complex",
-	"check-circle":         "circle-check-big",
-	"check-circle-2":       "circle-check",
-	"check-square":         "square-check-big",
-	"circle-slashed":       "circle-slash-2",
-	"clipboard-edit":       "clipboard-pen",
-	"clipboard-signature":  "clipboard-pen-line",
-	"code-2":               "code-xml",
-	"columns":              "columns-2",
-	"copyright":            "circle-letter-c",
-	"curly-braces":         "braces",
-	"divide-circle":        "circle-divide",
-	"divide-square":        "square-divide",
-	"download-cloud":       "cloud-download",
-	"edit":                 "square-pen",
-	"edit-2":               "pen",
-	"edit-3":               "pen-line",
-	"file-audio":           "file-headphone",
-	"file-audio-2":         "file-headphone",
-	"file-badge-2":         "file-badge",
-	"file-bar-chart":       "file-chart-column-increasing",
-	"file-bar-chart-2":     "file-chart-column",
-	"file-check-2":         "file-check-corner",
-	"file-cog-2":           "file-cog",
-	"file-edit":            "file-pen",
-	"file-json":            "file-braces",
-	"file-json-2":          "file-braces-corner",
-	"file-key-2":           "file-key",
-	"file-line-chart":      "file-chart-line",
-	"file-lock-2":          "file-lock",
-	"file-minus-2":         "file-minus-corner",
-	"file-pie-chart":       "file-chart-pie",
-	"file-plus-2":          "file-plus-corner",
-	"file-question":        "file-question-mark",
-	"file-search-2":        "file-search-corner",
-	"file-signature":       "file-pen-line",
-	"file-type-2":          "file-type-corner",
-	"file-video":           "file-play",
-	"file-video-2":         "file-video-camera",
-	"file-volume-2":        "file-signal",
-	"file-warning":         "file-exclamation-point",
-	"file-x-2":             "file-x-corner",
-	"filter":               "funnel",
-	"fingerprint":          "fingerprint-pattern",
-	"flip-horizontal":      "square-axis-dashed-vertical",
-	"flip-horizontal-2":    "carets-to-axis-dashed-horizontal",
-	"flip-vertical":        "square-axis-dashed-horizontal",
-	"flip-vertical-2":      "carets-to-axis-dashed-vertical",
-	"folder-cog-2":         "folder-cog",
-	"folder-edit":          "folder-pen",
-	"form-input":           "rectangle-ellipsis",
-	"frown":                "face-slightly-frowning",
-	"function-square":      "square-function",
-	"git-commit":           "git-commit-horizontal",
-	"globe-2":              "earth",
-	"grab":                 "hand-grab",
-	"grid":                 "grid-3x3",
-	"heading":              "letter-h",
-	"help-circle":          "circle-question-mark",
-	"history":              "rotate-ccw-clock",
-	"home":                 "house",
-	"ice-cream":            "ice-cream-cone",
-	"indent":               "list-indent-increase",
-	"inspect":              "square-mouse-pointer",
-	"laptop-2":             "laptop-minimal",
-	"laugh":                "face-grinning",
-	"layout":               "panels-top-left",
-	"line-chart":           "chart-line",
-	"loader-2":             "loader-circle",
-	"mail-question":        "mail-question-mark",
-	"mail-warning":         "mail-exclamation-point",
-	"meh":                  "face-neutral",
-	"mic-2":                "mic-vocal",
-	"minus-circle":         "circle-minus",
-	"minus-square":         "square-minus",
-	"more-horizontal":      "ellipsis",
-	"more-vertical":        "ellipsis-vertical",
-	"music":                "eighth-notes",
-	"music-2":              "eighth-note",
-	"music-3":              "half-note",
-	"music-4":              "sixteenth-notes",
-	"outdent":              "list-indent-decrease",
-	"paintbrush-2":         "paintbrush-vertical",
-	"palmtree":             "tree-palm",
-	"pause-circle":         "circle-pause",
-	"pause-octagon":        "octagon-pause",
-	"pie-chart":            "chart-pie",
-	"play-circle":          "circle-play",
-	"plus-circle":          "circle-plus",
-	"plus-square":          "square-plus",
-	"podcast":              "mic-signal",
-	"shield-alert":         "shield-exclamation-point",
-	"shield-close":         "shield-x",
-	"sidebar":              "panel-left",
-	"sidebar-close":        "panel-left-close",
-	"sidebar-open":         "panel-left-open",
-	"sliders":              "sliders-vertical",
-	"smile":                "face-slightly-smiling",
-	"smile-plus":           "face-slightly-smiling-plus",
-	"sort-asc":             "arrow-up-narrow-wide",
-	"sort-desc":            "arrow-down-wide-narrow",
-	"stop-circle":          "circle-stop",
-	"terminal-square":      "square-terminal",
-	"train":                "tram-front",
-	"trash-2":              "trash",
-	"tv-2":                 "tv-minimal",
-	"unlock":               "lock-open",
-	"upload-cloud":         "cloud-upload",
-	"verified":             "badge-check",
-	"wand-2":               "wand-sparkles",
-	"waves":                "waves-horizontal",
-	"wrap-text":            "text-wrap",
-	"x-circle":             "circle-x",
-	"x-octagon":            "octagon-x",
-	"x-square":             "square-x",
+	"accessibility":           "person-wheelchair-mobility",
+	"alarm-check":             "alarm-clock-check",
+	"alarm-minus":             "alarm-clock-minus",
+	"alarm-plus":              "alarm-clock-plus",
+	"album":                   "square-bookmark",
+	"alert-circle":            "circle-exclamation-point",
+	"alert-octagon":           "octagon-exclamation-point",
+	"alert-triangle":          "triangle-exclamation-point",
+	"align-center":            "text-align-center",
+	"align-justify":           "text-align-justify",
+	"align-left":              "text-align-start",
+	"align-right":             "text-align-end",
+	"angry":                   "face-angry",
+	"annoyed":                 "face-expressionless",
+	"archive-restore":         "archive-arrow-up",
+	"arrow-down-circle":       "circle-arrow-down",
+	"arrow-left-circle":       "circle-arrow-left",
+	"arrow-right-circle":      "circle-arrow-right",
+	"arrow-up-circle":         "circle-arrow-up",
+	"bar-chart":               "chart-no-axes-column-increasing",
+	"bar-chart-2":             "chart-no-axes-column",
+	"bar-chart-3":             "chart-column",
+	"bar-chart-4":             "chart-column-increasing",
+	"bar-chart-horizontal":    "chart-bar",
+	"bike":                    "person-cycling",
+	"bold":                    "letter-b",
+	"box-select":              "square-dashed",
+	"building-2":              "building-complex",
+	"check-circle":            "circle-check-big",
+	"check-circle-2":          "circle-check",
+	"check-square":            "square-check-big",
+	"circle-slashed":          "circle-slash-2",
+	"clipboard-edit":          "clipboard-pen",
+	"clipboard-signature":     "clipboard-pen-line",
+	"code-2":                  "code-xml",
+	"columns":                 "columns-2",
+	"copyright":               "circle-letter-c",
+	"curly-braces":            "braces",
+	"divide-circle":           "circle-divide",
+	"divide-square":           "square-divide",
+	"download-cloud":          "cloud-download",
+	"edit":                    "square-pen",
+	"edit-2":                  "pen",
+	"edit-3":                  "pen-line",
+	"file-audio":              "file-headphone",
+	"file-audio-2":            "file-headphone",
+	"file-badge-2":            "file-badge",
+	"file-bar-chart":          "file-chart-column-increasing",
+	"file-bar-chart-2":        "file-chart-column",
+	"file-check-2":            "file-check-corner",
+	"file-cog-2":              "file-cog",
+	"file-edit":               "file-pen",
+	"file-json":               "file-braces",
+	"file-json-2":             "file-braces-corner",
+	"file-key-2":              "file-key",
+	"file-line-chart":         "file-chart-line",
+	"file-lock-2":             "file-lock",
+	"file-minus-2":            "file-minus-corner",
+	"file-pie-chart":          "file-chart-pie",
+	"file-plus-2":             "file-plus-corner",
+	"file-question":           "file-question-mark",
+	"file-search-2":           "file-search-corner",
+	"file-signature":          "file-pen-line",
+	"file-type-2":             "file-type-corner",
+	"file-video":              "file-play",
+	"file-video-2":            "file-video-camera",
+	"file-volume-2":           "file-signal",
+	"file-warning":            "file-exclamation-point",
+	"file-x-2":                "file-x-corner",
+	"filter":                  "funnel",
+	"fingerprint":             "fingerprint-pattern",
+	"flip-horizontal":         "square-axis-dashed-vertical",
+	"flip-horizontal-2":       "carets-to-axis-dashed-horizontal",
+	"flip-vertical":           "square-axis-dashed-horizontal",
+	"flip-vertical-2":         "carets-to-axis-dashed-vertical",
+	"folder-cog-2":            "folder-cog",
+	"folder-edit":             "folder-pen",
+	"form-input":              "rectangle-ellipsis",
+	"frown":                   "face-slightly-frowning",
+	"function-square":         "square-function",
+	"git-commit":              "git-commit-horizontal",
+	"globe-2":                 "earth",
+	"grab":                    "hand-grab",
+	"grid":                    "grid-3x3",
+	"heading":                 "letter-h",
+	"help-circle":             "circle-question-mark",
+	"history":                 "rotate-ccw-clock",
+	"home":                    "house",
+	"ice-cream":               "ice-cream-cone",
+	"indent":                  "list-indent-increase",
+	"inspect":                 "square-mouse-pointer",
+	"laptop-2":                "laptop-minimal",
+	"laugh":                   "face-grinning",
+	"layout":                  "panels-top-left",
+	"line-chart":              "chart-line",
+	"link-2":                  "link-horizontal",
+	"link-2-off":              "link-horizontal-off",
+	"loader-2":                "loader-circle",
+	"mail-question":           "mail-question-mark",
+	"mail-warning":            "mail-exclamation-point",
+	"meh":                     "face-neutral",
+	"mic-2":                   "mic-vocal",
+	"minus-circle":            "circle-minus",
+	"minus-square":            "square-minus",
+	"more-horizontal":         "ellipsis",
+	"more-vertical":           "ellipsis-vertical",
+	"music":                   "eighth-notes",
+	"music-2":                 "eighth-note",
+	"music-3":                 "half-note",
+	"music-4":                 "sixteenth-notes",
+	"navigation-2":            "navigation-vertical",
+	"navigation-2-off":        "navigation-vertical-off",
+	"outdent":                 "list-indent-decrease",
+	"paintbrush-2":            "paintbrush-vertical",
+	"palmtree":                "tree-palm",
+	"pause-circle":            "circle-pause",
+	"pause-octagon":           "octagon-pause",
+	"person-standing":         "person-arms-spread",
+	"pie-chart":               "chart-pie",
+	"play-circle":             "circle-play",
+	"plus-circle":             "circle-plus",
+	"plus-square":             "square-plus",
+	"podcast":                 "mic-signal",
+	"shield-alert":            "shield-exclamation-point",
+	"shield-close":            "shield-x",
+	"sidebar":                 "panel-left",
+	"sidebar-close":           "panel-left-close",
+	"sidebar-open":            "panel-left-open",
+	"sliders":                 "sliders-vertical",
+	"smile":                   "face-slightly-smiling",
+	"smile-plus":              "face-slightly-smiling-plus",
+	"sort-asc":                "arrow-up-narrow-wide",
+	"sort-desc":               "arrow-down-wide-narrow",
+	"square-split-horizontal": "square-axis-vertical",
+	"square-split-vertical":   "square-axis-horizontal",
+	"stop-circle":             "circle-stop",
+	"terminal-square":         "square-terminal",
+	"train":                   "tram-front",
+	"trash-2":                 "trash",
+	"tv-2":                    "tv-minimal",
+	"unlink":                  "link-broken",
+	"unlink-2":                "link-horizontal-broken",
+	"unlock":                  "lock-open",
+	"upload-cloud":            "cloud-upload",
+	"verified":                "badge-check",
+	"wand-2":                  "wand-sparkles",
+	"waves":                   "waves-horizontal",
+	"wrap-text":               "text-wrap",
+	"x-circle":                "circle-x",
+	"x-octagon":               "octagon-x",
+	"x-square":                "square-x",
 }
