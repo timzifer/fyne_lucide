@@ -2,12 +2,11 @@
 
 package fyne_lucide
 
-// All 2089 icons of this package.
+// All 2212 icons of this package.
 var (
 	IconAArrowDown                       = icon{"a-arrow-down"}
 	IconAArrowUp                         = icon{"a-arrow-up"}
 	IconALargeSmall                      = icon{"a-large-small"}
-	IconAccessibility                    = icon{"accessibility"}
 	IconActivity                         = icon{"activity"}
 	IconAd                               = icon{"ad"}
 	IconAirVent                          = icon{"air-vent"}
@@ -51,6 +50,12 @@ var (
 	IconAperture                         = icon{"aperture"}
 	IconAppWindow                        = icon{"app-window"}
 	IconAppWindowMac                     = icon{"app-window-mac"}
+	IconAppWindowMacMinus                = icon{"app-window-mac-minus"}
+	IconAppWindowMacPlus                 = icon{"app-window-mac-plus"}
+	IconAppWindowMacX                    = icon{"app-window-mac-x"}
+	IconAppWindowMinus                   = icon{"app-window-minus"}
+	IconAppWindowPlus                    = icon{"app-window-plus"}
+	IconAppWindowX                       = icon{"app-window-x"}
 	IconApple                            = icon{"apple"}
 	IconArchive                          = icon{"archive"}
 	IconArchiveArrowDown                 = icon{"archive-arrow-down"}
@@ -136,6 +141,7 @@ var (
 	IconBadgeInfo                        = icon{"badge-info"}
 	IconBadgeJapaneseYen                 = icon{"badge-japanese-yen"}
 	IconBadgeMinus                       = icon{"badge-minus"}
+	IconBadgeOff                         = icon{"badge-off"}
 	IconBadgePercent                     = icon{"badge-percent"}
 	IconBadgePlus                        = icon{"badge-plus"}
 	IconBadgePoundSterling               = icon{"badge-pound-sterling"}
@@ -145,6 +151,7 @@ var (
 	IconBadgeTurkishLira                 = icon{"badge-turkish-lira"}
 	IconBadgeX                           = icon{"badge-x"}
 	IconBaggageClaim                     = icon{"baggage-claim"}
+	IconBalcony                          = icon{"balcony"}
 	IconBallWave                         = icon{"ball-wave"}
 	IconBalloon                          = icon{"balloon"}
 	IconBan                              = icon{"ban"}
@@ -158,7 +165,9 @@ var (
 	IconBanknoteX                        = icon{"banknote-x"}
 	IconBarcode                          = icon{"barcode"}
 	IconBarrel                           = icon{"barrel"}
+	IconBaseball                         = icon{"baseball"}
 	IconBaseline                         = icon{"baseline"}
+	IconBasketball                       = icon{"basketball"}
 	IconBath                             = icon{"bath"}
 	IconBattery                          = icon{"battery"}
 	IconBatteryCharging                  = icon{"battery-charging"}
@@ -167,6 +176,7 @@ var (
 	IconBatteryLow                       = icon{"battery-low"}
 	IconBatteryMedium                    = icon{"battery-medium"}
 	IconBatteryPlus                      = icon{"battery-plus"}
+	IconBeachBall                        = icon{"beach-ball"}
 	IconBeaker                           = icon{"beaker"}
 	IconBean                             = icon{"bean"}
 	IconBeanOff                          = icon{"bean-off"}
@@ -191,7 +201,7 @@ var (
 	IconBetweenVerticalEnd               = icon{"between-vertical-end"}
 	IconBetweenVerticalStart             = icon{"between-vertical-start"}
 	IconBicepsFlexed                     = icon{"biceps-flexed"}
-	IconBike                             = icon{"bike"}
+	IconBigWave                          = icon{"big-wave"}
 	IconBinary                           = icon{"binary"}
 	IconBinoculars                       = icon{"binoculars"}
 	IconBiohazard                        = icon{"biohazard"}
@@ -252,10 +262,15 @@ var (
 	IconBotX                             = icon{"bot-x"}
 	IconBottleWine                       = icon{"bottle-wine"}
 	IconBowArrow                         = icon{"bow-arrow"}
+	IconBowlChopsticks                   = icon{"bowl-chopsticks"}
+	IconBowling                          = icon{"bowling"}
 	IconBox                              = icon{"box"}
+	IconBoxDashed                        = icon{"box-dashed"}
 	IconBoxes                            = icon{"boxes"}
 	IconBoxesLinked                      = icon{"boxes-linked"}
+	IconBoxingGlove                      = icon{"boxing-glove"}
 	IconBraces                           = icon{"braces"}
+	IconBracesSigma                      = icon{"braces-sigma"}
 	IconBrackets                         = icon{"brackets"}
 	IconBrain                            = icon{"brain"}
 	IconBrainCircuit                     = icon{"brain-circuit"}
@@ -280,6 +295,8 @@ var (
 	IconBug                              = icon{"bug"}
 	IconBugOff                           = icon{"bug-off"}
 	IconBugPlay                          = icon{"bug-play"}
+	IconBugStop                          = icon{"bug-stop"}
+	IconBugX                             = icon{"bug-x"}
 	IconBuilding                         = icon{"building"}
 	IconBuildingComplex                  = icon{"building-complex"}
 	IconBuildingComplexPlus              = icon{"building-complex-plus"}
@@ -302,7 +319,10 @@ var (
 	IconCalendarChevronsRight            = icon{"calendar-chevrons-right"}
 	IconCalendarClock                    = icon{"calendar-clock"}
 	IconCalendarCog                      = icon{"calendar-cog"}
+	IconCalendarDayFirst                 = icon{"calendar-day-first"}
+	IconCalendarDayLast                  = icon{"calendar-day-last"}
 	IconCalendarDays                     = icon{"calendar-days"}
+	IconCalendarDot                      = icon{"calendar-dot"}
 	IconCalendarFold                     = icon{"calendar-fold"}
 	IconCalendarHeart                    = icon{"calendar-heart"}
 	IconCalendarMinus                    = icon{"calendar-minus"}
@@ -311,11 +331,14 @@ var (
 	IconCalendarPlus                     = icon{"calendar-plus"}
 	IconCalendarPlus2                    = icon{"calendar-plus-2"}
 	IconCalendarRange                    = icon{"calendar-range"}
+	IconCalendarRss                      = icon{"calendar-rss"}
 	IconCalendarSearch                   = icon{"calendar-search"}
 	IconCalendarSync                     = icon{"calendar-sync"}
 	IconCalendarX                        = icon{"calendar-x"}
 	IconCalendarX2                       = icon{"calendar-x-2"}
 	IconCalendars                        = icon{"calendars"}
+	IconCamcorder                        = icon{"camcorder"}
+	IconCamcorderOff                     = icon{"camcorder-off"}
 	IconCamera                           = icon{"camera"}
 	IconCameraOff                        = icon{"camera-off"}
 	IconCan                              = icon{"can"}
@@ -331,7 +354,9 @@ var (
 	IconCar                              = icon{"car"}
 	IconCarBattery                       = icon{"car-battery"}
 	IconCarFront                         = icon{"car-front"}
+	IconCarPlug                          = icon{"car-plug"}
 	IconCarTaxiFront                     = icon{"car-taxi-front"}
+	IconCarZap                           = icon{"car-zap"}
 	IconCaravan                          = icon{"caravan"}
 	IconCardSim                          = icon{"card-sim"}
 	IconCaretsFromAxisDashedHorizontal   = icon{"carets-from-axis-dashed-horizontal"}
@@ -401,6 +426,7 @@ var (
 	IconChevronUp                        = icon{"chevron-up"}
 	IconChevronsDown                     = icon{"chevrons-down"}
 	IconChevronsDownUp                   = icon{"chevrons-down-up"}
+	IconChevronsDownUpOffset             = icon{"chevrons-down-up-offset"}
 	IconChevronsFromAxisDashedHorizontal = icon{"chevrons-from-axis-dashed-horizontal"}
 	IconChevronsFromAxisDashedVertical   = icon{"chevrons-from-axis-dashed-vertical"}
 	IconChevronsFromAxisHorizontal       = icon{"chevrons-from-axis-horizontal"}
@@ -410,12 +436,14 @@ var (
 	IconChevronsLeftRightEllipsis        = icon{"chevrons-left-right-ellipsis"}
 	IconChevronsRight                    = icon{"chevrons-right"}
 	IconChevronsRightLeft                = icon{"chevrons-right-left"}
+	IconChevronsRightLeftOffset          = icon{"chevrons-right-left-offset"}
 	IconChevronsToAxisDashedHorizontal   = icon{"chevrons-to-axis-dashed-horizontal"}
 	IconChevronsToAxisDashedVertical     = icon{"chevrons-to-axis-dashed-vertical"}
 	IconChevronsToAxisHorizontal         = icon{"chevrons-to-axis-horizontal"}
 	IconChevronsToAxisVertical           = icon{"chevrons-to-axis-vertical"}
 	IconChevronsUp                       = icon{"chevrons-up"}
 	IconChevronsUpDown                   = icon{"chevrons-up-down"}
+	IconChocolateBar                     = icon{"chocolate-bar"}
 	IconChurch                           = icon{"church"}
 	IconCigarette                        = icon{"cigarette"}
 	IconCigaretteOff                     = icon{"cigarette-off"}
@@ -444,6 +472,7 @@ var (
 	IconCircleDashedCheck                = icon{"circle-dashed-check"}
 	IconCircleDivide                     = icon{"circle-divide"}
 	IconCircleDollarSign                 = icon{"circle-dollar-sign"}
+	IconCircleDollarSignOff              = icon{"circle-dollar-sign-off"}
 	IconCircleDot                        = icon{"circle-dot"}
 	IconCircleDotDashed                  = icon{"circle-dot-dashed"}
 	IconCircleEllipsis                   = icon{"circle-ellipsis"}
@@ -482,6 +511,7 @@ var (
 	IconCircleLetterX                    = icon{"circle-letter-x"}
 	IconCircleLetterY                    = icon{"circle-letter-y"}
 	IconCircleLetterZ                    = icon{"circle-letter-z"}
+	IconCircleList                       = icon{"circle-list"}
 	IconCircleMinus                      = icon{"circle-minus"}
 	IconCircleOff                        = icon{"circle-off"}
 	IconCirclePause                      = icon{"circle-pause"}
@@ -496,11 +526,14 @@ var (
 	IconCircleSlash                      = icon{"circle-slash"}
 	IconCircleSlash2                     = icon{"circle-slash-2"}
 	IconCircleSmall                      = icon{"circle-small"}
+	IconCircleSmallOff                   = icon{"circle-small-off"}
+	IconCircleSpeedLines                 = icon{"circle-speed-lines"}
 	IconCircleStar                       = icon{"circle-star"}
 	IconCircleStop                       = icon{"circle-stop"}
 	IconCircleUser                       = icon{"circle-user"}
 	IconCircleUserRound                  = icon{"circle-user-round"}
 	IconCircleX                          = icon{"circle-x"}
+	IconCirclesSmall                     = icon{"circles-small"}
 	IconCircuitBoard                     = icon{"circuit-board"}
 	IconCitrus                           = icon{"citrus"}
 	IconClapperboard                     = icon{"clapperboard"}
@@ -540,6 +573,7 @@ var (
 	IconClockExclamationPoint            = icon{"clock-exclamation-point"}
 	IconClockFading                      = icon{"clock-fading"}
 	IconClockPlus                        = icon{"clock-plus"}
+	IconClockX                           = icon{"clock-x"}
 	IconClosedCaption                    = icon{"closed-caption"}
 	IconCloud                            = icon{"cloud"}
 	IconCloudBackup                      = icon{"cloud-backup"}
@@ -570,6 +604,8 @@ var (
 	IconCog                              = icon{"cog"}
 	IconCoins                            = icon{"coins"}
 	IconColumns2                         = icon{"columns-2"}
+	IconColumns2PlusLeft                 = icon{"columns-2-plus-left"}
+	IconColumns2PlusRight                = icon{"columns-2-plus-right"}
 	IconColumns3                         = icon{"columns-3"}
 	IconColumns3Cog                      = icon{"columns-3-cog"}
 	IconColumns4                         = icon{"columns-4"}
@@ -639,6 +675,7 @@ var (
 	IconDessert                          = icon{"dessert"}
 	IconDiagramFlowHorizontal            = icon{"diagram-flow-horizontal"}
 	IconDiagramFlowVertical              = icon{"diagram-flow-vertical"}
+	IconDiagramSankey                    = icon{"diagram-sankey"}
 	IconDiameter                         = icon{"diameter"}
 	IconDiamond                          = icon{"diamond"}
 	IconDiamondMinus                     = icon{"diamond-minus"}
@@ -656,6 +693,7 @@ var (
 	IconDisc2                            = icon{"disc-2"}
 	IconDisc3                            = icon{"disc-3"}
 	IconDiscAlbum                        = icon{"disc-album"}
+	IconDisplayPort                      = icon{"display-port"}
 	IconDivide                           = icon{"divide"}
 	IconDna                              = icon{"dna"}
 	IconDnaOff                           = icon{"dna-off"}
@@ -682,6 +720,7 @@ var (
 	IconDroplets                         = icon{"droplets"}
 	IconDrum                             = icon{"drum"}
 	IconDrumstick                        = icon{"drumstick"}
+	IconDuck                             = icon{"duck"}
 	IconDumbbell                         = icon{"dumbbell"}
 	IconEar                              = icon{"ear"}
 	IconEarOff                           = icon{"ear-off"}
@@ -691,11 +730,13 @@ var (
 	IconEarthLock                        = icon{"earth-lock"}
 	IconEclipse                          = icon{"eclipse"}
 	IconEgg                              = icon{"egg"}
+	IconEggCrack                         = icon{"egg-crack"}
 	IconEggFried                         = icon{"egg-fried"}
 	IconEggOff                           = icon{"egg-off"}
 	IconEighthNote                       = icon{"eighth-note"}
 	IconEighthNotes                      = icon{"eighth-notes"}
 	IconEject                            = icon{"eject"}
+	IconElevator                         = icon{"elevator"}
 	IconEllipse                          = icon{"ellipse"}
 	IconEllipsis                         = icon{"ellipsis"}
 	IconEllipsisVertical                 = icon{"ellipsis-vertical"}
@@ -778,6 +819,7 @@ var (
 	IconFileSymlink                      = icon{"file-symlink"}
 	IconFileTerminal                     = icon{"file-terminal"}
 	IconFileText                         = icon{"file-text"}
+	IconFileTextSparkles                 = icon{"file-text-sparkles"}
 	IconFileType                         = icon{"file-type"}
 	IconFileTypeCorner                   = icon{"file-type-corner"}
 	IconFileUp                           = icon{"file-up"}
@@ -812,6 +854,7 @@ var (
 	IconFolder                           = icon{"folder"}
 	IconFolderArchive                    = icon{"folder-archive"}
 	IconFolderBookmark                   = icon{"folder-bookmark"}
+	IconFolderBox                        = icon{"folder-box"}
 	IconFolderCheck                      = icon{"folder-check"}
 	IconFolderClock                      = icon{"folder-clock"}
 	IconFolderClosed                     = icon{"folder-closed"}
@@ -827,11 +870,13 @@ var (
 	IconFolderKey                        = icon{"folder-key"}
 	IconFolderLock                       = icon{"folder-lock"}
 	IconFolderMinus                      = icon{"folder-minus"}
+	IconFolderNetwork                    = icon{"folder-network"}
 	IconFolderOpen                       = icon{"folder-open"}
 	IconFolderOpenDot                    = icon{"folder-open-dot"}
 	IconFolderOutput                     = icon{"folder-output"}
 	IconFolderPen                        = icon{"folder-pen"}
 	IconFolderPlus                       = icon{"folder-plus"}
+	IconFolderPlusCorner                 = icon{"folder-plus-corner"}
 	IconFolderRoot                       = icon{"folder-root"}
 	IconFolderSearch                     = icon{"folder-search"}
 	IconFolderSearch2                    = icon{"folder-search-2"}
@@ -843,6 +888,8 @@ var (
 	IconFolderUsers                      = icon{"folder-users"}
 	IconFolderX                          = icon{"folder-x"}
 	IconFolders                          = icon{"folders"}
+	IconFootball                         = icon{"football"}
+	IconFootballHelmet                   = icon{"football-helmet"}
 	IconFootprints                       = icon{"footprints"}
 	IconForklift                         = icon{"forklift"}
 	IconForm                             = icon{"form"}
@@ -894,16 +941,19 @@ var (
 	IconGlobe                            = icon{"globe"}
 	IconGlobeBan                         = icon{"globe-ban"}
 	IconGlobeCheck                       = icon{"globe-check"}
+	IconGlobeClock                       = icon{"globe-clock"}
 	IconGlobeCode                        = icon{"globe-code"}
 	IconGlobeLock                        = icon{"globe-lock"}
 	IconGlobeOff                         = icon{"globe-off"}
 	IconGlobePlus                        = icon{"globe-plus"}
 	IconGlobeX                           = icon{"globe-x"}
 	IconGoal                             = icon{"goal"}
+	IconGolfBall                         = icon{"golf-ball"}
 	IconGpu                              = icon{"gpu"}
 	IconGraduationCap                    = icon{"graduation-cap"}
 	IconGrape                            = icon{"grape"}
 	IconGraphHub                         = icon{"graph-hub"}
+	IconGraphPath                        = icon{"graph-path"}
 	IconGraphRing                        = icon{"graph-ring"}
 	IconGraphStar                        = icon{"graph-star"}
 	IconGrid2x2                          = icon{"grid-2x2"}
@@ -913,6 +963,9 @@ var (
 	IconGrid3x2                          = icon{"grid-3x2"}
 	IconGrid3x3                          = icon{"grid-3x3"}
 	IconGrid3x3Off                       = icon{"grid-3x3-off"}
+	IconGridLines                        = icon{"grid-lines"}
+	IconGridLinesHorizontal              = icon{"grid-lines-horizontal"}
+	IconGridLinesVertical                = icon{"grid-lines-vertical"}
 	IconGrip                             = icon{"grip"}
 	IconGripHorizontal                   = icon{"grip-horizontal"}
 	IconGripVertical                     = icon{"grip-vertical"}
@@ -924,6 +977,7 @@ var (
 	IconHam                              = icon{"ham"}
 	IconHamburger                        = icon{"hamburger"}
 	IconHammer                           = icon{"hammer"}
+	IconHammerBallPeen                   = icon{"hammer-ball-peen"}
 	IconHand                             = icon{"hand"}
 	IconHandCoins                        = icon{"hand-coins"}
 	IconHandFist                         = icon{"hand-fist"}
@@ -935,6 +989,7 @@ var (
 	IconHandTruck                        = icon{"hand-truck"}
 	IconHandbag                          = icon{"handbag"}
 	IconHandleBottomRight                = icon{"handle-bottom-right"}
+	IconHandsFolded                      = icon{"hands-folded"}
 	IconHandshake                        = icon{"handshake"}
 	IconHardDrive                        = icon{"hard-drive"}
 	IconHardDriveDownload                = icon{"hard-drive-download"}
@@ -968,6 +1023,7 @@ var (
 	IconHighlighter                      = icon{"highlighter"}
 	IconHikingStick                      = icon{"hiking-stick"}
 	IconHockeyStick                      = icon{"hockey-stick"}
+	IconHole                             = icon{"hole"}
 	IconHop                              = icon{"hop"}
 	IconHopOff                           = icon{"hop-off"}
 	IconHospital                         = icon{"hospital"}
@@ -979,21 +1035,26 @@ var (
 	IconHouseArrowLeft                   = icon{"house-arrow-left"}
 	IconHouseArrowRight                  = icon{"house-arrow-right"}
 	IconHouseCog                         = icon{"house-cog"}
+	IconHouseCrackGround                 = icon{"house-crack-ground"}
 	IconHouseHeart                       = icon{"house-heart"}
 	IconHousePlug                        = icon{"house-plug"}
 	IconHousePlus                        = icon{"house-plus"}
+	IconHousePlusCenter                  = icon{"house-plus-center"}
 	IconHouseWifi                        = icon{"house-wifi"}
 	IconHouses                           = icon{"houses"}
 	IconIceCreamBowl                     = icon{"ice-cream-bowl"}
 	IconIceCreamCone                     = icon{"ice-cream-cone"}
+	IconIceSkate                         = icon{"ice-skate"}
 	IconIdCard                           = icon{"id-card"}
 	IconIdCardLanyard                    = icon{"id-card-lanyard"}
 	IconImage                            = icon{"image"}
 	IconImageDown                        = icon{"image-down"}
+	IconImageExclamationPoint            = icon{"image-exclamation-point"}
 	IconImageMinus                       = icon{"image-minus"}
 	IconImageOff                         = icon{"image-off"}
 	IconImagePlay                        = icon{"image-play"}
 	IconImagePlus                        = icon{"image-plus"}
+	IconImageSparkles                    = icon{"image-sparkles"}
 	IconImageUp                          = icon{"image-up"}
 	IconImageUpscale                     = icon{"image-upscale"}
 	IconImages                           = icon{"images"}
@@ -1007,6 +1068,7 @@ var (
 	IconIterationCcw                     = icon{"iteration-ccw"}
 	IconIterationCw                      = icon{"iteration-cw"}
 	IconIvBag                            = icon{"iv-bag"}
+	IconJacket                           = icon{"jacket"}
 	IconJapaneseYen                      = icon{"japanese-yen"}
 	IconJoystick                         = icon{"joystick"}
 	IconKanban                           = icon{"kanban"}
@@ -1031,6 +1093,8 @@ var (
 	IconLaptop                           = icon{"laptop"}
 	IconLaptopMinimal                    = icon{"laptop-minimal"}
 	IconLaptopMinimalCheck               = icon{"laptop-minimal-check"}
+	IconLaptopMinimalOff                 = icon{"laptop-minimal-off"}
+	IconLaptopMinimalX                   = icon{"laptop-minimal-x"}
 	IconLaser                            = icon{"laser"}
 	IconLasso                            = icon{"lasso"}
 	IconLassoSelect                      = icon{"lasso-select"}
@@ -1055,6 +1119,8 @@ var (
 	IconLayoutTemplate                   = icon{"layout-template"}
 	IconLeaf                             = icon{"leaf"}
 	IconLeafyGreen                       = icon{"leafy-green"}
+	IconLeather                          = icon{"leather"}
+	IconLeatherOff                       = icon{"leather-off"}
 	IconLectern                          = icon{"lectern"}
 	IconLens                             = icon{"lens"}
 	IconLensConcave                      = icon{"lens-concave"}
@@ -1102,8 +1168,12 @@ var (
 	IconLineSquiggle                     = icon{"line-squiggle"}
 	IconLineStyle                        = icon{"line-style"}
 	IconLink                             = icon{"link"}
-	IconLink2                            = icon{"link-2"}
-	IconLink2Off                         = icon{"link-2-off"}
+	IconLinkBroken                       = icon{"link-broken"}
+	IconLinkHorizontal                   = icon{"link-horizontal"}
+	IconLinkHorizontalBroken             = icon{"link-horizontal-broken"}
+	IconLinkHorizontalOff                = icon{"link-horizontal-off"}
+	IconLinkInterlocked                  = icon{"link-interlocked"}
+	IconLinkOff                          = icon{"link-off"}
 	IconList                             = icon{"list"}
 	IconListCheck                        = icon{"list-check"}
 	IconListChecks                       = icon{"list-checks"}
@@ -1128,6 +1198,7 @@ var (
 	IconListTree                         = icon{"list-tree"}
 	IconListVideo                        = icon{"list-video"}
 	IconListX                            = icon{"list-x"}
+	IconListXCorner                      = icon{"list-x-corner"}
 	IconLoader                           = icon{"loader"}
 	IconLoaderCircle                     = icon{"loader-circle"}
 	IconLoaderPinwheel                   = icon{"loader-pinwheel"}
@@ -1156,6 +1227,7 @@ var (
 	IconMailPlus                         = icon{"mail-plus"}
 	IconMailQuestionMark                 = icon{"mail-question-mark"}
 	IconMailSearch                       = icon{"mail-search"}
+	IconMailSend                         = icon{"mail-send"}
 	IconMailX                            = icon{"mail-x"}
 	IconMailbox                          = icon{"mailbox"}
 	IconMails                            = icon{"mails"}
@@ -1298,9 +1370,9 @@ var (
 	IconMoveUpRight                      = icon{"move-up-right"}
 	IconMoveVertical                     = icon{"move-vertical"}
 	IconNavigation                       = icon{"navigation"}
-	IconNavigation2                      = icon{"navigation-2"}
-	IconNavigation2Off                   = icon{"navigation-2-off"}
 	IconNavigationOff                    = icon{"navigation-off"}
+	IconNavigationVertical               = icon{"navigation-vertical"}
+	IconNavigationVerticalOff            = icon{"navigation-vertical-off"}
 	IconNepaliRupee                      = icon{"nepali-rupee"}
 	IconNetwork                          = icon{"network"}
 	IconNewspaper                        = icon{"newspaper"}
@@ -1329,6 +1401,7 @@ var (
 	IconOrigami                          = icon{"origami"}
 	IconPackage                          = icon{"package"}
 	IconPackage2                         = icon{"package-2"}
+	IconPackageArrowBendUpLeft           = icon{"package-arrow-bend-up-left"}
 	IconPackageCheck                     = icon{"package-check"}
 	IconPackageMinus                     = icon{"package-minus"}
 	IconPackageOpen                      = icon{"package-open"}
@@ -1338,6 +1411,7 @@ var (
 	IconPackageSearch                    = icon{"package-search"}
 	IconPackageX                         = icon{"package-x"}
 	IconPaintBucket                      = icon{"paint-bucket"}
+	IconPaintGun                         = icon{"paint-gun"}
 	IconPaintRoller                      = icon{"paint-roller"}
 	IconPaintbrush                       = icon{"paintbrush"}
 	IconPaintbrushVertical               = icon{"paintbrush-vertical"}
@@ -1366,6 +1440,7 @@ var (
 	IconPanelsTopLeft                    = icon{"panels-top-left"}
 	IconPaperBag                         = icon{"paper-bag"}
 	IconPaperclip                        = icon{"paperclip"}
+	IconParallelogram                    = icon{"parallelogram"}
 	IconParasol                          = icon{"parasol"}
 	IconParentheses                      = icon{"parentheses"}
 	IconPark                             = icon{"park"}
@@ -1386,7 +1461,20 @@ var (
 	IconPentagon                         = icon{"pentagon"}
 	IconPercent                          = icon{"percent"}
 	IconPerfumeBottle                    = icon{"perfume-bottle"}
-	IconPersonStanding                   = icon{"person-standing"}
+	IconPerson                           = icon{"person"}
+	IconPersonArmsSpread                 = icon{"person-arms-spread"}
+	IconPersonCycling                    = icon{"person-cycling"}
+	IconPersonEllipse                    = icon{"person-ellipse"}
+	IconPersonHeight                     = icon{"person-height"}
+	IconPersonRunning                    = icon{"person-running"}
+	IconPersonSitting                    = icon{"person-sitting"}
+	IconPersonSwimming                   = icon{"person-swimming"}
+	IconPersonWalking                    = icon{"person-walking"}
+	IconPersonWalkingCane                = icon{"person-walking-cane"}
+	IconPersonWalkingStick               = icon{"person-walking-stick"}
+	IconPersonWheelchair                 = icon{"person-wheelchair"}
+	IconPersonWheelchairMobility         = icon{"person-wheelchair-mobility"}
+	IconPersonsHoldingHands              = icon{"persons-holding-hands"}
 	IconPhi                              = icon{"phi"}
 	IconPhilippinePeso                   = icon{"philippine-peso"}
 	IconPhone                            = icon{"phone"}
@@ -1414,6 +1502,7 @@ var (
 	IconPizza                            = icon{"pizza"}
 	IconPlane                            = icon{"plane"}
 	IconPlaneLanding                     = icon{"plane-landing"}
+	IconPlaneOff                         = icon{"plane-off"}
 	IconPlaneTakeoff                     = icon{"plane-takeoff"}
 	IconPlantPot                         = icon{"plant-pot"}
 	IconPlay                             = icon{"play"}
@@ -1472,7 +1561,10 @@ var (
 	IconRectangleEllipsis                = icon{"rectangle-ellipsis"}
 	IconRectangleGoggles                 = icon{"rectangle-goggles"}
 	IconRectangleHorizontal              = icon{"rectangle-horizontal"}
+	IconRectangleHorizontalPlay          = icon{"rectangle-horizontal-play"}
+	IconRectangleHorizontalPlus          = icon{"rectangle-horizontal-plus"}
 	IconRectangleVertical                = icon{"rectangle-vertical"}
+	IconRectangleVerticalArrowDown       = icon{"rectangle-vertical-arrow-down"}
 	IconRecycle                          = icon{"recycle"}
 	IconRedo                             = icon{"redo"}
 	IconRedo2                            = icon{"redo-2"}
@@ -1515,6 +1607,8 @@ var (
 	IconRouteOff                         = icon{"route-off"}
 	IconRouter                           = icon{"router"}
 	IconRows2                            = icon{"rows-2"}
+	IconRows2PlusBottom                  = icon{"rows-2-plus-bottom"}
+	IconRows2PlusTop                     = icon{"rows-2-plus-top"}
 	IconRows3                            = icon{"rows-3"}
 	IconRows4                            = icon{"rows-4"}
 	IconRss                              = icon{"rss"}
@@ -1556,13 +1650,16 @@ var (
 	IconScreenShare                      = icon{"screen-share"}
 	IconScreenShareOff                   = icon{"screen-share-off"}
 	IconScrew                            = icon{"screw"}
+	IconScrewdriver                      = icon{"screwdriver"}
 	IconScroll                           = icon{"scroll"}
 	IconScrollText                       = icon{"scroll-text"}
 	IconSearch                           = icon{"search"}
 	IconSearchCheck                      = icon{"search-check"}
 	IconSearchCode                       = icon{"search-code"}
 	IconSearchExclamationPoint           = icon{"search-exclamation-point"}
+	IconSearchPlus                       = icon{"search-plus"}
 	IconSearchSlash                      = icon{"search-slash"}
+	IconSearchSparkles                   = icon{"search-sparkles"}
 	IconSearchX                          = icon{"search-x"}
 	IconSection                          = icon{"section"}
 	IconSend                             = icon{"send"}
@@ -1585,6 +1682,7 @@ var (
 	IconShell                            = icon{"shell"}
 	IconShelvingUnit                     = icon{"shelving-unit"}
 	IconShield                           = icon{"shield"}
+	IconShieldArrowRightEnter            = icon{"shield-arrow-right-enter"}
 	IconShieldBan                        = icon{"shield-ban"}
 	IconShieldCheck                      = icon{"shield-check"}
 	IconShieldCog                        = icon{"shield-cog"}
@@ -1618,6 +1716,7 @@ var (
 	IconShrink                           = icon{"shrink"}
 	IconShrub                            = icon{"shrub"}
 	IconShuffle                          = icon{"shuffle"}
+	IconShuttlecock                      = icon{"shuttlecock"}
 	IconSigma                            = icon{"sigma"}
 	IconSignal                           = icon{"signal"}
 	IconSignalHigh                       = icon{"signal-high"}
@@ -1755,6 +1854,7 @@ var (
 	IconSquareLetterY                    = icon{"square-letter-y"}
 	IconSquareLetterZ                    = icon{"square-letter-z"}
 	IconSquareLibrary                    = icon{"square-library"}
+	IconSquareList                       = icon{"square-list"}
 	IconSquareMenu                       = icon{"square-menu"}
 	IconSquareMinus                      = icon{"square-minus"}
 	IconSquareMousePointer               = icon{"square-mouse-pointer"}
@@ -1773,6 +1873,7 @@ var (
 	IconSquarePilcrow                    = icon{"square-pilcrow"}
 	IconSquarePlay                       = icon{"square-play"}
 	IconSquarePlus                       = icon{"square-plus"}
+	IconSquarePlusCorner                 = icon{"square-plus-corner"}
 	IconSquarePower                      = icon{"square-power"}
 	IconSquareRadical                    = icon{"square-radical"}
 	IconSquareRoundCorner                = icon{"square-round-corner"}
@@ -1780,14 +1881,21 @@ var (
 	IconSquareSigma                      = icon{"square-sigma"}
 	IconSquareSlash                      = icon{"square-slash"}
 	IconSquareSparkles                   = icon{"square-sparkles"}
-	IconSquareSplitHorizontal            = icon{"square-split-horizontal"}
-	IconSquareSplitVertical              = icon{"square-split-vertical"}
 	IconSquareSquare                     = icon{"square-square"}
 	IconSquareStack                      = icon{"square-stack"}
 	IconSquareStar                       = icon{"square-star"}
 	IconSquareStop                       = icon{"square-stop"}
 	IconSquareTerminal                   = icon{"square-terminal"}
 	IconSquareText                       = icon{"square-text"}
+	IconSquareTextAlignBottomCenter      = icon{"square-text-align-bottom-center"}
+	IconSquareTextAlignBottomLeft        = icon{"square-text-align-bottom-left"}
+	IconSquareTextAlignBottomRight       = icon{"square-text-align-bottom-right"}
+	IconSquareTextAlignMiddleCenter      = icon{"square-text-align-middle-center"}
+	IconSquareTextAlignMiddleLeft        = icon{"square-text-align-middle-left"}
+	IconSquareTextAlignMiddleRight       = icon{"square-text-align-middle-right"}
+	IconSquareTextAlignTopCenter         = icon{"square-text-align-top-center"}
+	IconSquareTextAlignTopLeft           = icon{"square-text-align-top-left"}
+	IconSquareTextAlignTopRight          = icon{"square-text-align-top-right"}
 	IconSquareUser                       = icon{"square-user"}
 	IconSquareUserRound                  = icon{"square-user-round"}
 	IconSquareX                          = icon{"square-x"}
@@ -1798,6 +1906,8 @@ var (
 	IconSquircle                         = icon{"squircle"}
 	IconSquircleDashed                   = icon{"squircle-dashed"}
 	IconSquirrel                         = icon{"squirrel"}
+	IconStairsArrowDownLeft              = icon{"stairs-arrow-down-left"}
+	IconStairsArrowUpRight               = icon{"stairs-arrow-up-right"}
 	IconStamp                            = icon{"stamp"}
 	IconStar                             = icon{"star"}
 	IconStarCheck                        = icon{"star-check"}
@@ -1806,6 +1916,7 @@ var (
 	IconStarOff                          = icon{"star-off"}
 	IconStarPlus                         = icon{"star-plus"}
 	IconStarX                            = icon{"star-x"}
+	IconSteeringWheel                    = icon{"steering-wheel"}
 	IconStepBack                         = icon{"step-back"}
 	IconStepForward                      = icon{"step-forward"}
 	IconStethoscope                      = icon{"stethoscope"}
@@ -1850,13 +1961,16 @@ var (
 	IconTableCellsMerge                  = icon{"table-cells-merge"}
 	IconTableCellsSplit                  = icon{"table-cells-split"}
 	IconTableColumnsSplit                = icon{"table-columns-split"}
+	IconTableDictionary                  = icon{"table-dictionary"}
 	IconTableOfContents                  = icon{"table-of-contents"}
 	IconTableProperties                  = icon{"table-properties"}
 	IconTableRowsSplit                   = icon{"table-rows-split"}
+	IconTableTennis                      = icon{"table-tennis"}
 	IconTablet                           = icon{"tablet"}
 	IconTabletSmartphone                 = icon{"tablet-smartphone"}
 	IconTablets                          = icon{"tablets"}
 	IconTag                              = icon{"tag"}
+	IconTagCog                           = icon{"tag-cog"}
 	IconTagPlus                          = icon{"tag-plus"}
 	IconTagX                             = icon{"tag-x"}
 	IconTags                             = icon{"tags"}
@@ -1868,6 +1982,7 @@ var (
 	IconTangent                          = icon{"tangent"}
 	IconTarget                           = icon{"target"}
 	IconTelescope                        = icon{"telescope"}
+	IconTennisBall                       = icon{"tennis-ball"}
 	IconTent                             = icon{"tent"}
 	IconTentTree                         = icon{"tent-tree"}
 	IconTerminal                         = icon{"terminal"}
@@ -1928,10 +2043,12 @@ var (
 	IconTrailer                          = icon{"trailer"}
 	IconTrainFront                       = icon{"train-front"}
 	IconTrainFrontTunnel                 = icon{"train-front-tunnel"}
+	IconTrainHighSpeed                   = icon{"train-high-speed"}
 	IconTrainTrack                       = icon{"train-track"}
 	IconTramFront                        = icon{"tram-front"}
 	IconTransgender                      = icon{"transgender"}
 	IconTrash                            = icon{"trash"}
+	IconTrashLeaf                        = icon{"trash-leaf"}
 	IconTrashOff                         = icon{"trash-off"}
 	IconTreeDeciduous                    = icon{"tree-deciduous"}
 	IconTreePalm                         = icon{"tree-palm"}
@@ -1945,6 +2062,7 @@ var (
 	IconTriangleExclamationPoint         = icon{"triangle-exclamation-point"}
 	IconTriangleRight                    = icon{"triangle-right"}
 	IconTrophy                           = icon{"trophy"}
+	IconTrowel                           = icon{"trowel"}
 	IconTruck                            = icon{"truck"}
 	IconTruckElectric                    = icon{"truck-electric"}
 	IconTubeLotion                       = icon{"tube-lotion"}
@@ -1964,14 +2082,13 @@ var (
 	IconUndoDot                          = icon{"undo-dot"}
 	IconUngroup                          = icon{"ungroup"}
 	IconUniversity                       = icon{"university"}
-	IconUnlink                           = icon{"unlink"}
-	IconUnlink2                          = icon{"unlink-2"}
 	IconUnplug                           = icon{"unplug"}
 	IconUpload                           = icon{"upload"}
 	IconUsb                              = icon{"usb"}
 	IconUsbCPort                         = icon{"usb-c-port"}
 	IconUser                             = icon{"user"}
 	IconUserCheck                        = icon{"user-check"}
+	IconUserClock                        = icon{"user-clock"}
 	IconUserCog                          = icon{"user-cog"}
 	IconUserExclamationPoint             = icon{"user-exclamation-point"}
 	IconUserGroup                        = icon{"user-group"}
@@ -1980,9 +2097,11 @@ var (
 	IconUserMinus                        = icon{"user-minus"}
 	IconUserPen                          = icon{"user-pen"}
 	IconUserPlus                         = icon{"user-plus"}
+	IconUserQuestionMark                 = icon{"user-question-mark"}
 	IconUserRound                        = icon{"user-round"}
 	IconUserRoundArrowLeft               = icon{"user-round-arrow-left"}
 	IconUserRoundCheck                   = icon{"user-round-check"}
+	IconUserRoundClock                   = icon{"user-round-clock"}
 	IconUserRoundCog                     = icon{"user-round-cog"}
 	IconUserRoundExclamationPoint        = icon{"user-round-exclamation-point"}
 	IconUserRoundGroup                   = icon{"user-round-group"}
@@ -1990,9 +2109,11 @@ var (
 	IconUserRoundMinus                   = icon{"user-round-minus"}
 	IconUserRoundPen                     = icon{"user-round-pen"}
 	IconUserRoundPlus                    = icon{"user-round-plus"}
+	IconUserRoundQuestionMark            = icon{"user-round-question-mark"}
 	IconUserRoundSearch                  = icon{"user-round-search"}
 	IconUserRoundShield                  = icon{"user-round-shield"}
 	IconUserRoundStar                    = icon{"user-round-star"}
+	IconUserRoundStethoscope             = icon{"user-round-stethoscope"}
 	IconUserRoundX                       = icon{"user-round-x"}
 	IconUserSearch                       = icon{"user-search"}
 	IconUserShield                       = icon{"user-shield"}
@@ -2023,6 +2144,7 @@ var (
 	IconVirus                            = icon{"virus"}
 	IconVirusOff                         = icon{"virus-off"}
 	IconVoicemail                        = icon{"voicemail"}
+	IconVolcano                          = icon{"volcano"}
 	IconVolleyball                       = icon{"volleyball"}
 	IconVolume                           = icon{"volume"}
 	IconVolume1                          = icon{"volume-1"}
@@ -2036,6 +2158,7 @@ var (
 	IconWallpaper                        = icon{"wallpaper"}
 	IconWand                             = icon{"wand"}
 	IconWandSparkles                     = icon{"wand-sparkles"}
+	IconWardrobe                         = icon{"wardrobe"}
 	IconWarehouse                        = icon{"warehouse"}
 	IconWarehouseWaves                   = icon{"warehouse-waves"}
 	IconWashingMachine                   = icon{"washing-machine"}
