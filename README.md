@@ -1,6 +1,10 @@
 # fyne_lucide
 
 [![CI](https://github.com/timzifer/fyne_lucide/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fyne_lucide/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fyne_lucide.svg)](https://pkg.go.dev/github.com/timzifer/fyne_lucide)
+[![Release](https://img.shields.io/github/v/release/timzifer/fyne_lucide?sort=semver)](https://github.com/timzifer/fyne_lucide/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne_lucide)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [Lucide](https://lucide.dev/icons) (v1.74.0) for [Fyne](https://fyne.io) apps, embedded into your
 binary and colorable at runtime. Requires Go 1.21+ and Fyne 2.3+.
