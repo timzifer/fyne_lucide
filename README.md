@@ -6,7 +6,7 @@
 [![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne_lucide)](go.mod)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[Lucide](https://lucide.dev/icons) (v1.74.0) for [Fyne](https://fyne.io) apps, embedded into your
+[Lucide](https://lucide.dev/icons) (v1.97.0) for [Fyne](https://fyne.io) apps, embedded into your
 binary and colorable at runtime. Requires Go 1.21+ and Fyne 2.3+.
 
 ## Install
